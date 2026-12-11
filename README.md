@@ -42,7 +42,7 @@
 
 ### KHIZRA HASSAN
 
-<img src="./finalpic1.jpg" width="130" alt="Khizra's Picture"/>
+<img src="./adventurer-1795340147254.png" width="130" alt="Khizra's Picture"/>
 
 **Computer Science Student**
 
